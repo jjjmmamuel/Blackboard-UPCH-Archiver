@@ -1,0 +1,21 @@
+{
+  "blackboard_url": "https://upch.blackboard.com/?new_loc=%2Fultra%2F",
+  "courses_url": "https://upch.blackboard.com/ultra/course",
+  "academic_year": "2026",
+  "output_directory": "AUTO",
+  "headless": false,
+  "slow_mo_ms": 0,
+  "timeout_ms": 45000,
+  "max_scroll_rounds": 30,
+  "max_expand_controls": 260,
+  "max_document_pages_per_course": 120,
+  "document_navigation_timeout_ms": 12000,
+  "document_render_wait_ms": 700,
+  "download_all_file_types": true,
+  "allowed_extensions": [
+    ".pdf", ".doc", ".docx", ".ppt", ".pptx", ".xls", ".xlsx",
+    ".csv", ".txt", ".rtf", ".zip", ".rar", ".7z", ".png", ".jpg",
+    ".jpeg", ".gif", ".svg", ".mp3", ".wav", ".mp4", ".mov", ".mkv",
+    ".py", ".java", ".c", ".cpp", ".h", ".sql", ".ipynb", ".json", ".xml"
+  ]
+}
